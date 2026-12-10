@@ -1,0 +1,7 @@
+{
+  "name": "colour-grade",
+  "description": "Colour grades phone footage with ffmpeg — fixes iPhone HDR that blows out when posted, previews five looks on stills, then encodes once.",
+  "author": {
+    "name": "Tom Griffiths"
+  }
+}

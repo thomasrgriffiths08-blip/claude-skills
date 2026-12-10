@@ -1,0 +1,7 @@
+{
+  "name": "trend-scripts",
+  "description": "Researches what's trending on the topic, picks a format that's already working, then writes a timed, word-for-word short-form script with on-screen text, pacing and a caption.",
+  "author": {
+    "name": "Tom Griffiths"
+  }
+}

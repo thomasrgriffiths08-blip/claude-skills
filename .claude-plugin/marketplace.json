@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "tom-claude-skills",
-  "description": "Opinionated Claude Code skills for building client websites, CRMs, and search visibility — the actual stack behind the builds, not a demo.",
+  "description": "Opinionated Claude Code skills for building client websites, CRMs and search visibility, plus the content stack behind the videos — the actual tools, not a demo.",
   "owner": {
     "name": "Tom Griffiths"
   },
@@ -29,6 +29,51 @@
       "description": "One prompt, one finished site: a multi-agent overhaul covering classic SEO, generative engine optimization, and AI-search visibility, that audits in parallel and loops until the site comes back clean.",
       "source": "./plugins/seo-geo-ai",
       "category": "productivity",
+      "author": {
+        "name": "Tom Griffiths"
+      }
+    },
+    {
+      "name": "reel-edit",
+      "description": "Raw talking-head and screen-demo footage in, a finished Reel or TikTok out — pauses cut, the right screenshots on the right words, simple captions, voice levelled. Edits that look like a person made them.",
+      "source": "./plugins/reel-edit",
+      "category": "content",
+      "author": {
+        "name": "Tom Griffiths"
+      }
+    },
+    {
+      "name": "trend-scripts",
+      "description": "Researches what's trending on the topic, picks a format that's already working, then writes a timed, word-for-word short-form script with on-screen text, pacing and a caption.",
+      "source": "./plugins/trend-scripts",
+      "category": "content",
+      "author": {
+        "name": "Tom Griffiths"
+      }
+    },
+    {
+      "name": "hook-research",
+      "description": "Pulls the first 3 seconds from outlier videos in your niche, finds the patterns that held viewers, and writes 10 ranked hooks — picture, text and first line.",
+      "source": "./plugins/hook-research",
+      "category": "content",
+      "author": {
+        "name": "Tom Griffiths"
+      }
+    },
+    {
+      "name": "content-ideation",
+      "description": "Finds videos beating their channel's usual views in your niche, works out why they won, and turns them into a ranked idea bank you can film this week.",
+      "source": "./plugins/content-ideation",
+      "category": "content",
+      "author": {
+        "name": "Tom Griffiths"
+      }
+    },
+    {
+      "name": "colour-grade",
+      "description": "Colour grades phone footage with ffmpeg — fixes iPhone HDR that blows out when posted, previews five looks on stills, then encodes once.",
+      "source": "./plugins/colour-grade",
+      "category": "content",
       "author": {
         "name": "Tom Griffiths"
       }
