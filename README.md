@@ -1,6 +1,6 @@
 # Claude Code skills for building client work
 
-Three skills I use daily to build websites, CRMs, and search visibility for real clients. Not demos — this is the working stack, with the opinions left in.
+The skills I use daily: three for building websites, CRMs and search visibility for real clients, and five for making the content. Not demos — this is the working stack, with the opinions left in.
 
 ## Install
 
@@ -20,6 +20,16 @@ Then install whichever you want:
 
 ```bash
 /plugin install seo-geo-ai@tom-claude-skills
+```
+
+The content skills install the same way:
+
+```bash
+/plugin install reel-edit@tom-claude-skills
+/plugin install trend-scripts@tom-claude-skills
+/plugin install hook-research@tom-claude-skills
+/plugin install content-ideation@tom-claude-skills
+/plugin install colour-grade@tom-claude-skills
 ```
 
 They trigger on their own once installed — you don't have to name them. Ask for a landing page and `better-websites` engages; ask for a pipeline tool and `crm-build` does.
@@ -72,6 +82,20 @@ Covers three things that are usually sold separately:
 It trains itself on the specific site first, writing a profile it keeps and reuses. Then it audits across five dimensions in parallel, fixes what it finds, verifies with a deterministic checker, and loops until a full sweep comes back with nothing new.
 
 Two design decisions worth knowing about. A round only counts as clean when the auditors find nothing *and* the checker passes — auditors agreeing with each other isn't the same as a good site. And any fix that needs a fact nobody has (a real opening time, a genuine review) is never quietly marked done; it lands in a `blocked` list and comes back as an owner action. A fix silently dropped is how a site ships broken while reporting clean.
+
+## Content skills
+
+Five skills for short-form video, from the one everyone needs to the one almost nobody uses.
+
+| Skill | What it does |
+|---|---|
+| `reel-edit` | Raw footage in, a finished reel out. Pauses cut, screenshots on the right words, simple captions, voice at -14 LUFS. |
+| `trend-scripts` | Checks what's trending, picks a format that's already working, then writes a timed, word-for-word script. |
+| `hook-research` | Studies the first 3 seconds of outlier videos in your niche and writes 10 hooks in the patterns that held viewers. |
+| `content-ideation` | Finds videos beating their channel's usual views, works out why, and gives you a ranked list of ideas to film. |
+| `colour-grade` | Grades phone footage with ffmpeg. Previews five looks on stills, fixes iPhone HDR, then encodes once. |
+
+The research skills use YouTube Shorts, TikTok and the open web (yt-dlp, `pip install yt-dlp`). None of them log into or scrape Instagram, because that's how accounts get restricted. `colour-grade` needs ffmpeg (`brew install ffmpeg`).
 
 ---
 
